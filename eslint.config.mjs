@@ -4,7 +4,7 @@ import prettierRecommended from 'eslint-plugin-prettier/recommended';
 
 export default tseslint.config(
   {
-    ignores: ['*.js', 'node_modules', 'dist'],
+    ignores: ['*.js', 'node_modules', 'dist', 'coverage'],
   },
   js.configs.recommended,
   tseslint.configs.recommended,
